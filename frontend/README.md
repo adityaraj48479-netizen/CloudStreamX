@@ -215,6 +215,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
   <strong>Built with ❤️ by the Kinnema Team</strong>
 </div>
 
+- Real logic Owner is Kinnema.
+
 ## 🌐 Decentralized Architecture
 
 Kinnema embraces decentralization through:

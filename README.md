@@ -226,7 +226,7 @@ Issues and pull requests are welcome. Include your operating system, the provide
 
 - [Open an issue](https://github.com/sumitni2620-max/CloudStreamX/issues)
 - [Telegram updates](https://t.me/sktechies)
-
+- Join Telegram For Updates.
 ---
 
 <p align="center"><sub>Made for personal libraries, long playlists, and one more episode.</sub></p>
